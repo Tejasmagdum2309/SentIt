@@ -16,8 +16,8 @@ jobs:
       - name: Deploy to production VM
         uses: appleboy/ssh-action@v1
         with:
-          host: 8.234.99.172
-          username: magdumtej1008
+          host: ${{ secrets.VM_HOST }}
+          username: ${{ secrets.VM_USER }}
           key: ${{ secrets.VM_SSH_PRIVATE_KEY }}
           script: |
             cd /home/magdumtej1008/SentIt

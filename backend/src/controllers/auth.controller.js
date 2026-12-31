@@ -95,7 +95,7 @@ export const googleCallbackController = async (req, res) => {
       }
     );
     
-    console.log("token",   `${process.env.FRONTEND_URL}/auth/callback?token=${token}`);
+    // console.log("token",   `${process.env.FRONTEND_URL}/auth/callback?token=${token}`);
     return res.redirect(
   `${process.env.FRONTEND_URL}/auth/callback?token=${token}`
    );
