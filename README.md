@@ -2,7 +2,7 @@
 
 An email campaign app: sign in with Google, then create and send campaigns through Gmail.
 
-**Live demo:** https://sent-it.vercel.app
+**Live demo:** : link expired...
 
 **Stack:** React (MUI), Express, PostgreSQL (Prisma), Redis, BullMQ
 
