@@ -92,3 +92,7 @@ docker compose down -v           # stop and DELETE all data
 - **`redirect_uri_mismatch`:** the redirect URI in Google Cloud must match the one above exactly.
 - **Emails stay unsent:** check `docker compose logs worker`.
 - **Port already in use:** change the host port in `docker-compose.yml`.
+
+## License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
